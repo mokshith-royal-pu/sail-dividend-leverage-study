@@ -1,0 +1,19 @@
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Excel temporary lock files & old draft workbook name
+~$*.xlsx
+Group_SAIL_FinancialModel_Final.xlsx
+
+# Archives (tracked uncompressed in repo instead)
+*.zip
+
+# Intermediate HTML render / superseded drafts / course handouts
+TheLeverageLeague_ResearchPaper_Final.html
+Literature_Review_Final.md
+Project Guidelines (2) (1).pdf
+CORP FIN-Project Proposal (1) (1) (1).pdf
+Corp Fin-lit.review (1) (1).pdf
+SAIL_Analysis_Progress_Report (1).pdf
