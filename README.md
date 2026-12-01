@@ -70,7 +70,7 @@ We evaluate **Steel Authority of India Limited (SAIL)** over **FY2017–FY2026**
 ## Repository Structure
 
 ```text
-├── Group_LEVERAGE_LEAGUE_ResearchPaper_Final.pdf    # Final 27-page research paper (APA 7th, appendices)
+├── Group_LEVERAGE_LEAGUE_ResearchPaper_Final.pdf    # Final 20-page research paper (APA 7th, appendices)
 ├── TheLeverageLeague_ResearchPaper_Final.md         # Markdown source of the research paper
 ├── Group_LEVERAGE_LEAGUE_FinancialModel_Final.xlsx  # 11-tab Excel model (1,332 verified formulas)
 ├── analysis_robustness.py                           # Reproducible Python event-study & robustness audit

@@ -3,9 +3,10 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Excel temporary lock files & old draft workbook name
+# Excel temporary lock files & old draft workbook / local Word copy
 ~$*.xlsx
 Group_SAIL_FinancialModel_Final.xlsx
+*.docx
 
 # Archives (tracked uncompressed in repo instead)
 *.zip
