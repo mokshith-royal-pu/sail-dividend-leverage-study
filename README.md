@@ -1,7 +1,7 @@
 # Dividend Policy and Debt Reduction in a Highly Leveraged Firm: Evidence from SAIL and Indian Steel Peers
 
 **Group:** The Leverage League (`Bandaru Jaya Akshitha`, `Prajna Sharma`, `Uppu Mokshith Royal`)  
-**Course Track:** Corporate Finance (AY 2026–2027) — Applied Company Analysis with Supporting Market Event-Study Evidence  
+**Course Track:** Corporate Finance — Applied Company Analysis with Supporting Market Event-Study Evidence  
 
 ---
 
